@@ -35,3 +35,21 @@ header { background-color: #f0f0f0; }
 main { background-color: #e0f7fa; }
 footer { background-color: #fce4ec; }
 .imagen { background-color: white; }
+
+.imagen-contenedor img {
+    max-width: 100%; 
+    height: auto;     
+    border-radius: 18px; 
+}
+
+
+.imagen-contenedor {
+    width: 150px;
+    height: 150px;
+    border: 2px solid black;
+    border-radius: 20px;
+    overflow: hidden; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
