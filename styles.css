@@ -13,3 +13,20 @@ header, main, footer {
     padding: 20px;
     text-align: center;
 }
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.imagen {
+    width: 150px;
+    height: 150px;
+    border: 2px solid black;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
